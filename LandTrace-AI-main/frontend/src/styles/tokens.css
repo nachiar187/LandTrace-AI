@@ -1,0 +1,112 @@
+:root {
+  /* === LandTrace AI Forest & Gold Surface System === */
+  --lt-bg-void: #071D16;
+  --lt-bg-canvas: #071D16;
+  --lt-bg-surface: #0B2B20;
+  --lt-bg-elevated: #10382A;
+  --lt-bg-sage: #0B2B20;
+  --lt-bg-glass: rgba(11, 43, 32, 0.8);
+  --lt-bg-glass-hover: rgba(16, 56, 42, 0.9);
+
+  /* === Forest Slate Surfaces === */
+  --lt-navy-950: #071D16;
+  --lt-navy-900: #0B2B20;
+  --lt-navy-850: #0E3427;
+  --lt-navy-800: #144333;
+  --lt-navy-700: #1D5541;
+
+  /* === Crisp Accessible Forest Typography === */
+  --lt-text-primary: #F8FAF5;
+  --lt-text-secondary: #A7B8AC;
+  --lt-text-muted: #8CA192;
+  --lt-text-inverse: #042419;
+
+  /* === Brand Primary: Solid Emerald + Forest Accents === */
+  --lt-blue-50: rgba(16, 185, 129, 0.12);
+  --lt-blue-100: rgba(16, 185, 129, 0.22);
+  --lt-blue-500: #10B981;
+  --lt-blue-600: #10B981;
+  --lt-blue-700: #34D399;
+  --lt-blue-glow: rgba(16, 185, 129, 0.24);
+
+  --lt-emerald-50: rgba(16, 185, 129, 0.14);
+  --lt-emerald-100: rgba(16, 185, 129, 0.24);
+  --lt-emerald-400: #34D399;
+  --lt-emerald-500: #10B981;
+  --lt-emerald-600: #059669;
+  --lt-emerald-700: #6EE7B7;
+  --lt-emerald-glow: rgba(16, 185, 129, 0.24);
+
+  /* === Secondary Accents Mapped to Forest & Gold Harmony === */
+  --lt-teal-50: rgba(16, 185, 129, 0.14);
+  --lt-teal-400: #34D399;
+  --lt-teal-500: #10B981;
+  --lt-teal-600: #6EE7B7;
+
+  --lt-cyan-50: rgba(212, 175, 55, 0.14);
+  --lt-cyan-100: rgba(212, 175, 55, 0.22);
+  --lt-cyan-400: #F5D77A;
+  --lt-cyan-500: #D4AF37;
+  --lt-cyan-700: #F5D77A;
+
+  --lt-violet-50: rgba(212, 175, 55, 0.14);
+  --lt-violet-100: rgba(212, 175, 55, 0.22);
+  --lt-violet-500: #D4AF37;
+  --lt-violet-600: #D4AF37;
+  --lt-violet-700: #F5D77A;
+
+  /* === Metallic & Champagne Gold + Semantic Warning === */
+  --lt-gold-50: rgba(212, 175, 55, 0.14);
+  --lt-gold-300: #F5D77A;
+  --lt-gold-400: #D4AF37;
+  --lt-gold-500: #F5D77A;
+  --lt-amber-50: rgba(245, 158, 11, 0.15);
+  --lt-amber-400: #F59E0B;
+  --lt-amber-500: #FBBF24;
+
+  /* === Semantic Error (Preserved) === */
+  --lt-rose-50: rgba(239, 68, 68, 0.15);
+  --lt-rose-400: #F87171;
+  --lt-rose-500: #EF4444;
+  --lt-rose-600: #DC2626;
+
+  /* === Borders & Dividers === */
+  --lt-border-subtle: rgba(167, 184, 172, 0.18);
+  --lt-border-default: rgba(167, 184, 172, 0.28);
+  --lt-border-strong: rgba(212, 175, 55, 0.45);
+  --lt-border-blue: rgba(212, 175, 55, 0.34);
+  --lt-border-emerald: rgba(16, 185, 129, 0.38);
+  --lt-border-teal: rgba(16, 185, 129, 0.36);
+  --lt-border-cyan: rgba(212, 175, 55, 0.34);
+  --lt-border-violet: rgba(212, 175, 55, 0.34);
+  --lt-border-gold: rgba(212, 175, 55, 0.42);
+  --lt-border-amber: rgba(245, 158, 11, 0.4);
+
+  /* === Bilingual Fonts (English + Tamil + Tabular Mono) === */
+  --lt-font-display: "Plus Jakarta Sans", "Inter", "Noto Sans Tamil", system-ui, -apple-system, sans-serif;
+  --lt-font-sans: "Inter", "Noto Sans Tamil", system-ui, -apple-system, sans-serif;
+  --lt-font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* === Radii === */
+  --lt-radius-sm: 8px;
+  --lt-radius-md: 11px;
+  --lt-radius-lg: 16px;
+  --lt-radius-xl: 20px;
+  --lt-radius-pill: 9999px;
+
+  /* === Forest & Gold Glass Elevation === */
+  --lt-shadow-sm: 0 2px 6px rgba(2, 10, 7, 0.35), 0 1px 2px rgba(212, 175, 55, 0.06);
+  --lt-shadow-md: 0 10px 26px -6px rgba(2, 10, 7, 0.52), 0 2px 8px -2px rgba(212, 175, 55, 0.1);
+  --lt-shadow-lg: 0 22px 46px -12px rgba(2, 10, 7, 0.65), 0 8px 20px -6px rgba(16, 185, 129, 0.14);
+  --lt-shadow-3d-sm: inset 0 1px 0 rgba(245, 215, 122, 0.14), 0 6px 16px -4px rgba(2, 10, 7, 0.48),
+    0 2px 6px -1px rgba(212, 175, 55, 0.1);
+  --lt-shadow-3d-md: inset 0 1px 0 rgba(245, 215, 122, 0.18), 0 16px 32px -10px rgba(2, 10, 7, 0.58),
+    0 6px 16px -4px rgba(212, 175, 55, 0.12);
+  --lt-shadow-3d-lg: inset 0 1px 0 rgba(245, 215, 122, 0.22), 0 24px 52px -14px rgba(2, 10, 7, 0.7),
+    0 12px 24px -6px rgba(16, 185, 129, 0.16);
+
+  /* === Motion === */
+  --lt-ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --lt-duration-fast: 150ms;
+  --lt-duration-base: 240ms;
+}
